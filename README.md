@@ -8,3 +8,4 @@
 | C1 | [Строки без повторяющихся символов](clojure/task-c1/README.md) |
 | C2 | [Бесконечная последовательность простых чисел](clojure/task-c2/README.md) |
 | C3 | [Параллельный ленивый filter](clojure/task-c3/README.md) |
+| C4 | [Производственная линия сейфов и часов](clojure/task-c4/README.md) |
