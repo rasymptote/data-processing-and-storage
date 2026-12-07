@@ -9,3 +9,4 @@
 | C2 | [Бесконечная последовательность простых чисел](clojure/task-c2/README.md) |
 | C3 | [Параллельный ленивый filter](clojure/task-c3/README.md) |
 | C4 | [Производственная линия сейфов и часов](clojure/task-c4/README.md) |
+| X1 | [Парсинг и консолидация people XML](java/task-x1/README.md) |
