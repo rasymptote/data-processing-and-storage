@@ -42,7 +42,7 @@ public class PeopleReader implements AutoCloseable {
                 case "gender" -> person.setGender(Gender.from(readTagWithValue()));
                 case "wife" -> person.setWife(readTagWithValue());
                 case "husband" -> person.setHusband(readTagWithValue());
-                case "spouce" -> person.setSpouse(Relative.of(readTagWithValue()));
+                case "spouce", "spouse" -> person.setSpouse(Relative.of(readTagWithValue()));
                 case "parent" -> person.addParent(Relative.of(readTagWithValue()));
                 case "father" -> person.addParent(Relative.of(readTagWithValue(), Gender.MALE));
                 case "mother" -> person.addParent(Relative.of(readTagWithValue(), Gender.FEMALE));

@@ -19,7 +19,7 @@ public record Relative(String value, Gender gender) {
         if (value == null || value.isBlank()) {
             return null;
         }
-        return new Relative(value.trim(), gender == null ? Gender.UNKNOWN : gender);
+        return new Relative(value.trim().replaceAll("\\s+", " "), gender == null ? Gender.UNKNOWN : gender);
     }
 
     public boolean isId() {
