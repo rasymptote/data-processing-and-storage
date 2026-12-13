@@ -14,3 +14,5 @@ target/
 .clj-kondo/
 *.iml
 *.jar
+java/task-x1/data/*.xml
+java/task-x1/*.xml
