@@ -10,3 +10,4 @@
 | C3 | [Параллельный ленивый filter](clojure/task-c3/README.md) |
 | C4 | [Производственная линия сейфов и часов](clojure/task-c4/README.md) |
 | C5 | [Задача обедающих философов](clojure/task-c5/README.md) |
+| C6 | [Конкурентное бронирование билетов](clojure/task-c6/README.md) |
